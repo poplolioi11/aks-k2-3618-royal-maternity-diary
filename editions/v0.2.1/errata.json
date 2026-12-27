@@ -1,0 +1,42 @@
+{
+  "version": "0.2.1",
+  "base_version": "0.2.0",
+  "base_version_doi": "10.5281/zenodo.24410620",
+  "base_archive_sha256": "cadb40d9bcd343707a5dad2d9e4f091b0025fabbd5f477165e3aaa8614eceba8",
+  "concept_doi": "10.5281/zenodo.24410610",
+  "editor": "Chu, Chen-Yu",
+  "scope": "Targeted AI inspection of the listed image regions with prior proposals visible. No new whole-volume review, human verification or expert review.",
+  "position_convention": "Zero-based Unicode codepoint spans in the full JSON text string, end excluded. JSON arrays are zero-based. Unprefixed and result_ fields give previous and current positions respectively. Each bbox is an approximate column region [left,top,right,bottom] in pixels from the top left at image_size. image_sha256 refers to the inspected page raster. base_image_sha256 identifies the corresponding scan in the previous edition. Renditions of the same page can have different hashes.",
+  "entries": [
+    {
+      "id": "E01",
+      "unit": "f04-r-c03",
+      "json_path": "pages[3].sides[0].columns[2].text",
+      "start": 17,
+      "end": 18,
+      "before": "□",
+      "after": "第",
+      "result_unit": "f04-r-c03",
+      "result_json_path": "pages[3].sides[0].columns[2].text",
+      "result_start": 17,
+      "result_end": 18,
+      "candidate": "第",
+      "decision": "補讀",
+      "reason": "「矣」「伏」之間字頂有兩組短筆，下部見中豎、斜撇及折鉤，暫讀「第」。",
+      "source_image": "https://jsg.aks.ac.kr/jsgimg/data/images/2018/10/30/dzi/20181030143659820.xml",
+      "image_sha256": "0269db4966081d52d09c3f54be9f76dc50aeaca055a98fd8bb771889a5bdfb1f",
+      "base_image_sha256": "0269db4966081d52d09c3f54be9f76dc50aeaca055a98fd8bb771889a5bdfb1f",
+      "image_size": [
+        3503,
+        2894
+      ],
+      "bbox": [
+        2964,
+        584,
+        3067,
+        2407
+      ]
+    }
+  ],
+  "retained": []
+}
